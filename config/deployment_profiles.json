@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "standard-office",
+      "name": "Standard Office PC",
+      "description": "Everyday office workstation.",
+      "app_ids": [
+        "google-chrome",
+        "microsoft-365-apps",
+        "adobe-acrobat-reader",
+        "7-zip",
+        "microsoft-teams"
+      ]
+    },
+    {
+      "id": "shared-pc",
+      "name": "Shared PC",
+      "description": "General-purpose computer used by several people.",
+      "app_ids": [
+        "google-chrome",
+        "mozilla-firefox",
+        "adobe-acrobat-reader",
+        "7-zip",
+        "vlc"
+      ]
+    },
+    {
+      "id": "remote-support",
+      "name": "Remote Support PC",
+      "description": "Computer that needs a remote support tool.",
+      "app_ids": [
+        "google-chrome",
+        "anydesk",
+        "7-zip",
+        "notepad-plus-plus"
+      ]
+    }
+  ]
+}

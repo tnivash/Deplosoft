@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "catalogue_version": "0.1.0-mock",
+  "mock": true,
+  "applications": [
+    {
+      "id": "google-chrome",
+      "display_name": "Google Chrome",
+      "publisher": "Google LLC",
+      "category": "Browsers",
+      "description": "Web browser.",
+      "source_type": "winget",
+      "package_id": "Google.Chrome",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free",
+      "license_notes": "Confirm the customer approves this browser.",
+      "requirements": [],
+      "security_software": false
+    },
+    {
+      "id": "mozilla-firefox",
+      "display_name": "Mozilla Firefox",
+      "publisher": "Mozilla",
+      "category": "Browsers",
+      "description": "Web browser.",
+      "source_type": "winget",
+      "package_id": "Mozilla.Firefox",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free",
+      "license_notes": "Confirm release channel (standard or ESR) with the customer.",
+      "requirements": [],
+      "security_software": false
+    },
+    {
+      "id": "microsoft-365-apps",
+      "display_name": "Microsoft 365 Apps",
+      "publisher": "Microsoft Corporation",
+      "category": "Office / Productivity",
+      "description": "Office apps.",
+      "source_type": "vendor_installer",
+      "package_id": null,
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Subscription required",
+      "license_notes": "Requires valid licensing and account activation. Planned method: Office Deployment Tool with a customer-approved configuration.",
+      "requirements": [
+        "license",
+        "sign_in",
+        "configuration"
+      ],
+      "security_software": false
+    },
+    {
+      "id": "notion",
+      "display_name": "Notion",
+      "publisher": "Notion Labs, Inc.",
+      "category": "Office / Productivity",
+      "description": "Notes and wiki.",
+      "source_type": "winget",
+      "package_id": "Notion.Notion",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free and paid plans",
+      "license_notes": "Account sign-in required. Check which plan the customer holds.",
+      "requirements": [
+        "sign_in"
+      ],
+      "security_software": false
+    },
+    {
+      "id": "adobe-acrobat-reader",
+      "display_name": "Adobe Acrobat Reader",
+      "publisher": "Adobe Inc.",
+      "category": "PDF",
+      "description": "PDF viewer.",
+      "source_type": "winget",
+      "package_id": "Adobe.Acrobat.Reader.64-bit",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free; paid features optional",
+      "license_notes": "Confirm edition and Adobe's distribution terms. Paid features need a subscription.",
+      "requirements": [],
+      "security_software": false
+    },
+    {
+      "id": "foxit-pdf-reader",
+      "display_name": "Foxit PDF Reader",
+      "publisher": "Foxit Software Inc.",
+      "category": "PDF",
+      "description": "PDF viewer.",
+      "source_type": "winget",
+      "package_id": "Foxit.FoxitReader",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free; check terms",
+      "license_notes": "Confirm the free edition's terms cover this customer's business use.",
+      "requirements": [],
+      "security_software": false
+    },
+    {
+      "id": "trend-micro-endpoint",
+      "display_name": "Trend Micro Endpoint",
+      "publisher": "Trend Micro",
+      "category": "Security",
+      "description": "Endpoint security.",
+      "source_type": "manual",
+      "package_id": null,
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Commercial licence required",
+      "license_notes": "Use the customer's authorised package and activation process. Requires explicit technician confirmation.",
+      "requirements": [
+        "license",
+        "configuration"
+      ],
+      "security_software": true
+    },
+    {
+      "id": "teamviewer",
+      "display_name": "TeamViewer",
+      "publisher": "TeamViewer",
+      "category": "Remote Support",
+      "description": "Remote support.",
+      "source_type": "winget",
+      "package_id": "TeamViewer.TeamViewer",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Licence required for commercial use",
+      "license_notes": "Free use is for personal purposes. Install only customer-approved editions.",
+      "requirements": [
+        "license"
+      ],
+      "security_software": false
+    },
+    {
+      "id": "anydesk",
+      "display_name": "AnyDesk",
+      "publisher": "AnyDesk Software GmbH",
+      "category": "Remote Support",
+      "description": "Remote support.",
+      "source_type": "winget",
+      "package_id": "AnyDesk.AnyDesk",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Licence required for commercial use",
+      "license_notes": "Free use is for personal purposes. Install only customer-approved editions.",
+      "requirements": [
+        "license"
+      ],
+      "security_software": false
+    },
+    {
+      "id": "7-zip",
+      "display_name": "7-Zip",
+      "publisher": "Igor Pavlov",
+      "category": "Utilities",
+      "description": "File archiver.",
+      "source_type": "winget",
+      "package_id": "7zip.7zip",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free, open source",
+      "license_notes": "No activation required.",
+      "requirements": [],
+      "security_software": false
+    },
+    {
+      "id": "vlc",
+      "display_name": "VLC media player",
+      "publisher": "VideoLAN",
+      "category": "Utilities",
+      "description": "Audio and video player.",
+      "source_type": "winget",
+      "package_id": "VideoLAN.VLC",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free, open source",
+      "license_notes": "No activation required.",
+      "requirements": [],
+      "security_software": false
+    },
+    {
+      "id": "notepad-plus-plus",
+      "display_name": "Notepad++",
+      "publisher": "Notepad++ Team",
+      "category": "Utilities",
+      "description": "Code editor.",
+      "source_type": "winget",
+      "package_id": "Notepad++.Notepad++",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Free, open source",
+      "license_notes": "No activation required.",
+      "requirements": [],
+      "security_software": false
+    },
+    {
+      "id": "microsoft-teams",
+      "display_name": "Microsoft Teams",
+      "publisher": "Microsoft Corporation",
+      "category": "Communication",
+      "description": "Chat and meetings.",
+      "source_type": "winget",
+      "package_id": "Microsoft.Teams",
+      "architecture": [
+        "x64"
+      ],
+      "requires_admin": null,
+      "license_summary": "Depends on customer plan",
+      "license_notes": "Needs a Microsoft account. Check the current deployment method and organisational policy.",
+      "requirements": [
+        "sign_in"
+      ],
+      "security_software": false
+    }
+  ]
+}
